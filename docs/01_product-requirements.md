@@ -3,32 +3,40 @@
 
 ## Problem
 
-[Who has the problem? What is difficult for them today? Alternatively, what need do you see this fulfilling in which user group?]
+It's difficult to graph an equation using code since you'd have to edit the code itself. This is to help a theoretical every day user who doesn't want to learn how to code but knows how to write a math equation.
 
 ## Desired outcome
 
-[What should be better or more interesting for users when this is done?]
+it should take 2 inputs (x and y) based on the variable t and output a graph to show the equation
 
 ## Scope
 
-[Which users, use cases, and features will this app cover?]
+this will cover any user attempting to graph a parametric function with most functions and operations
 
 ## Out of Scope
 
-[What features is this app specifically avoiding?]
+I plan on updating the app as I go, but I don't think I want to deal with extra variables, as I'm not sure how I'd implement them. Also I'll leave out complicated concepts like integrals cause I really don't want to use scipy. Also functions with more than 2 inputs like tan2(`a`,`b`) are not functions I'll be trying to implement.
 
 
 ## Requirements
 
+numpy
+re (builtin)
+dataclasses (builtin)
+typing (builtin)
+operator (builtin)
+math (builtin)
 
 ### The product must
 
-- 
+- take 2 inputs x and y
+- convert those inputs to functions
+- display the output as a graph
 
 ### The product should
 
-- 
+- use error handling to help users if they make a mistake in their input
 
 ### The product could
 
-- 
+- be able to take in tokens instead of a string?
